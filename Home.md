@@ -1,5 +1,5 @@
 Bienvenidos a RCBike wiki!
 
 
-# INTEGRANTES
-# METODOLOGÍA
+# Integrantes
+# Metodologia de desarrollo
