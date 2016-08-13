@@ -8,7 +8,7 @@ Bienvenidos a RCBike wiki!
 
 ## Metodologia de desarrollo
 
-# SCRUM
+### SCRUM
 
 
    * Colaboración estrecha con el cliente.
