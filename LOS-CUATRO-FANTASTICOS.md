@@ -1,4 +1,4 @@
-Bienvenidos a RCBike wiki!
+# Bienvenidos a RCBike wiki!
 
 ## Los 4 Fantasticos - Integrantes
 * [[Armando Perea]] - _Líder del Grupo_
