@@ -1,4 +1,4 @@
-"https://avatars1.githubusercontent.com/u/20893924?v=3&amp;u=1e89d2b643d276fe249b63f6587c2ca0abd400ab&amp;s=140" width="70"
+![FotoJuanCarlos](https://avatars1.githubusercontent.com/u/20893924?v=3&amp;u=1e89d2b643d276fe249b63f6587c2ca0abd400ab&amp;s=140)
 
 Juan Carlos Cifuentes Murcia
 
