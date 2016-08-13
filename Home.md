@@ -11,7 +11,7 @@ Bienvenidos a RCBike wiki!
 ### SCRUM
 
 
-   ** Colaboración estrecha con el cliente.
+   * Colaboración estrecha con el cliente.
    * Predisposición y respuesta al cambio.
    * Prefiere el conocimiento tácito de las personas al explícito de los procesos.
    * Desarrollo incremental con entregas funcionales frecuentes.
