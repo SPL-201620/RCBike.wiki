@@ -1,3 +1,5 @@
+![JUAN CARLOS](https://avatars2.githubusercontent.com/u/20938243?v=3&u=bb80acc3ded209f72c7286ccfddfb03fe5bb0ae5&s=140)
+
 Juan Carlos Cifuentes Murcia
 
 Ingeniero de telecomunicaciones, laboro como analista desarrollador de sistemas de información en el grupo de telemática de la Dirección Nacional de Escuelas de la Policía Nacional, experiencia básica en temas de análisis y desarrollo, incursiono en este campo tras la necesidad de soportar una herramienta de software ye existente en la institución, por este motivo termino atraído por el tema y hoy tengo gran interés por interiorizar la mayor cantidad de conceptos y conocimientos,  casado con dos hijos.
