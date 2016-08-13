@@ -8,13 +8,13 @@ Bienvenidos a RCBike wiki!
 
 ## Metodologia de desarrollo
 
-### SCRUM
+   ## SCRUM
 
 
-   # Colaboración estrecha con el cliente.
-   # Predisposición y respuesta al cambio.
-   # Prefiere el conocimiento tácito de las personas al explícito de los procesos.
-   # Desarrollo incremental con entregas funcionales frecuentes.
+   * Colaboración estrecha con el cliente.
+   * Predisposición y respuesta al cambio.
+   * Prefiere el conocimiento tácito de las personas al explícito de los procesos.
+   * Desarrollo incremental con entregas funcionales frecuentes.
    # Comunicación verbal directa entre los implicados en el proyecto.
    # Motivación y responsabilidad de los equipos por la auto-gestión, auto-organización y compromiso.
    # Simplicidad. Supresión de artefactos innecesarios en la gestión del proyecto.
