@@ -18,3 +18,11 @@
    * Comunicación verbal directa entre los implicados en el proyecto.
    * Motivación y responsabilidad de los equipos por la auto-gestión, auto-organización y compromiso.
    * Simplicidad. Supresión de artefactos innecesarios en la gestión del proyecto.
+
+## Calendario de actividades
+
+1. Exploración de nuevos casos de uso 16 de agosto de 2016
+2. Primer prototipo 23 de  agosto de 2016
+3. Primera entrega 7 de septiembre de 2016
+4. Segunda entrega 11 de octubre de 2016 
+5. Tercera entrega 1 de noviembre de 2016
