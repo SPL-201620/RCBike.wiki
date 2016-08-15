@@ -20,7 +20,7 @@
 ## Nuestros productos
 
 ### Full RC Bike
-Social
+* Social
 * Desplazamientos individuales
 * Desplazamientos en grupo
 * Configurador de bicicletas
