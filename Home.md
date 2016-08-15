@@ -17,13 +17,6 @@
 * Motivación y responsabilidad de los equipos por la auto-gestión, auto-organización y compromiso.
 * Simplicidad. Supresión de artefactos innecesarios en la gestión del proyecto.
 
-## Nuevas propuestas de valor
-### Domicilios
-Pide tu bicicleta desde cualquier parte de la ciudad y nosotros te la hacemos llegar
-### Partners internacionales (Roaming)
-Usa la bicicleta como transporte en ciudades como New York, París, etc. con nuestros socios internacionales
-
-
 ## Nuestros productos
 
 ### Full RC Bike
