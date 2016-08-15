@@ -8,7 +8,7 @@
 
 ## Metodologia de desarrollo
 
-### SCRUM
+### SCRUM - [_Board_](https://trello.com/b/7sFs4psx)
 * Colaboración estrecha con el cliente.
 * Predisposición y respuesta al cambio.
 * Prefiere el conocimiento tácito de las personas al explícito de los procesos.
