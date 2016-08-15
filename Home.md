@@ -27,21 +27,11 @@ Social
 * Sincronización de redes sociales
 * Reportes
 * Alquiler de bicicletas
-* Domicilios
-* Partners internacionales (Roaming)
 
 ### Basic RC Bike
 * Social
 * Desplazamientos individuales
 * Desplazamientos en grupo 
-
-### Full RC Bike
-* Social
-* Desplazamientos individuales
-* Desplazamientos en grupo
-* Sincronización de redes sociales
-* Alquiler de bicicletas
-* Partners internacionales (Roaming)
 
 
 ## Calendario de actividades
