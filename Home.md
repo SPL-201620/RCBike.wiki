@@ -1,5 +1,7 @@
 # Bienvenidos a RCBike wiki!
 
+![logo](http://i67.tinypic.com/20f6lps.jpg)
+
 ## Integrantes
 * [[Armando Perea]] - _Líder del Grupo_
 * [[Juan Carlos Cifuentes Murcia]] - _Líder de la Arquitectura_
