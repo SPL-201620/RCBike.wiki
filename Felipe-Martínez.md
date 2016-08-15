@@ -1,4 +1,4 @@
-
+![](https://avatars1.githubusercontent.com/u/101752)
 ## Biografía
 Ingeniero de Sistemas con aptitudes para el diseño y desarrollo de software; con fuertes conocimientos de ingeniería de software y marcado énfasis en el área de ingeniería de requerimientos. He desarrollado experiencia en el sector financiero, implementando sistemas web transaccionales usando Java. Me encuentro interesado en profundizar y fortalecer mi conocimiento en el área de Arquitectura de Software, me gusta enfrentar retos; disfruto aprender y programar.
 
