@@ -1,3 +1,4 @@
+# Diagramas
 ## Casos de uso
 
 ![dia](https://github.com/SPL-201620/RCBike/raw/archivos/CasosUsoRCBike.png)
