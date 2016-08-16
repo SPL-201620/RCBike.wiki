@@ -1,3 +1,3 @@
 [[Home]]
 
-[[Diagramas]]
+[[Entregables]]
