@@ -1,4 +1,4 @@
-# Bienvenidos a RCBike wiki!  por Los 4 Fantásticos 
+# Bienvenidos a **RCBike** wiki!  por _Los 4 Fantásticos_ 
  
 
 
@@ -11,7 +11,7 @@
 * [[Raúl Gómez]] - _Líder del desarrollo de productos_
 * [[Felipe Martínez]] - _Líder del desarrollo de activos y administración de la configuración_
 
-## Metodologia de desarrollo
+## Metodología de desarrollo
 
 ### SCRUM - [_Board_](https://trello.com/b/7sFs4psx)
 * Colaboración estrecha con el cliente.
