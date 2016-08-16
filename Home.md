@@ -17,7 +17,8 @@
 * Desarrollo incremental con entregas funcionales frecuentes.
 * Comunicación verbal directa entre los implicados en el proyecto.
 * Motivación y responsabilidad de los equipos por la auto-gestión, auto-organización y compromiso.
-* Simplicidad. Supresión de artefactos innecesarios en la gestión del proyecto.
+* Simplicidad. 
+* Supresión de artefactos innecesarios en la gestión del proyecto.
 
 ## Nuestros productos
 
