@@ -21,19 +21,29 @@
 
 ## Nuestros productos
 
-### Full RC Bike
+### RC Bike básico 
+
 * Social
 * Desplazamientos individuales
 * Desplazamientos en grupo
-* Configurador de bicicletas
-* Sincronización de redes sociales
 * Reportes
-* Alquiler de bicicletas
 
-### Basic RC Bike
+### RC Bike ventas
+
 * Social
 * Desplazamientos individuales
-* Desplazamientos en grupo 
+* Desplazamientos en grupo
+* Venta de bicicletas
+* Reportes 
+
+### RC Bike plus
+
+* Social
+* Desplazamientos individuales
+* Desplazamientos en grupo
+* Venta de bicicletas
+* Cicloparqueadero
+* Reportes 
 
 
 ## Calendario de actividades
