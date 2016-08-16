@@ -1,6 +1,4 @@
-# Bienvenidos a RCBike wiki! 
-
-# Los Cuatro Fantásticos 
+# Bienvenidos a RCBike wiki!  por Los Cuatro Fantásticos 
  
 
 
