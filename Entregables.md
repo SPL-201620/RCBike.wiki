@@ -1,7 +1,9 @@
 # Diagramas
-## Casos de uso
+## Casos de uso V1
 
-![dia](https://github.com/SPL-201620/RCBike/raw/archivos/CasosUsoRCBike.png)
+![casos de uso](https://github.com/SPL-201620/RCBike/raw/archivos/CasosUsoRCBike.png)
+
+## Casos de uso V2
 
 ## Clases
 
