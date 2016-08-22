@@ -19,6 +19,8 @@ Los vendedores usarán una sección del sistema donde podrán publicar y adminis
 ## Casos de uso
 _Definir el diagrama de casos de uso [Issue](https://github.com/SPL-201620/RCBike/issues/1)_
 ## Diagrama de clases
+_Definir nuevo diagrama de clases_ [Issue](https://github.com/SPL-201620/RCBike/issues/2)
 ## Diagrama de componentes
+_Definir nuevo diagrama de componentes_ [Issue](https://github.com/SPL-201620/RCBike/issues/4)
 ## Diagrama de despliegue
 _Definir el diagrama de despliegue [Issue](https://github.com/SPL-201620/RCBike/issues/5)_
