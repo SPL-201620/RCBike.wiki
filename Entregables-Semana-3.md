@@ -17,7 +17,8 @@ Este servicio es genérico para el grupo de clientes que manejamos en toda la so
 Los vendedores usarán una sección del sistema donde podrán publicar y administrar sus productos a la venta, por otro lado,  los compradores accederán a la búsqueda y compra de productos.
 
 ## Casos de uso
+_Definir el diagrama de despliegue [Issue](https://github.com/SPL-201620/RCBike/issues/1)_
 ## Diagrama de clases
 ## Diagrama de componentes
 ## Diagrama de despliegue
-_Definir el diagrama de despliegue basado en las propuestas del drive_
+_Definir el diagrama de despliegue [Issue](https://github.com/SPL-201620/RCBike/issues/5)_
