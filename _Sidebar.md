@@ -1,5 +1,5 @@
 [[Home]]
 
-[[Entregables]]
+[[Entregables Semana 2]]
 
 [[Entregables Semana3]]
