@@ -28,7 +28,7 @@ Los vendedores usarán una sección del sistema donde podrán publicar y adminis
 ## Casos de uso
 ![casosusorcbike](https://cloud.githubusercontent.com/assets/101752/17872345/3d37f510-6885-11e6-9bff-8520a6c5cc4f.png)
 ## Diagrama de clases
-_Definir nuevo diagrama de clases_ [Issue](https://github.com/SPL-201620/RCBike/issues/2)
+![clases](https://cloud.githubusercontent.com/assets/101752/17877799/a3213582-68ab-11e6-88e3-e75ef95e83a3.png)
 ## Diagrama de componentes
 _Definir nuevo diagrama de componentes_ [Issue](https://github.com/SPL-201620/RCBike/issues/4)
 ## Diagrama de despliegue
