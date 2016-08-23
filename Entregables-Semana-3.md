@@ -30,6 +30,6 @@ Los vendedores usarán una sección del sistema donde podrán publicar y adminis
 ## Diagrama de clases
 ![clases](https://cloud.githubusercontent.com/assets/101752/17877799/a3213582-68ab-11e6-88e3-e75ef95e83a3.png)
 ## Diagrama de componentes
-_Definir nuevo diagrama de componentes_ [Issue](https://github.com/SPL-201620/RCBike/issues/4)
+![componentes](https://cloud.githubusercontent.com/assets/101752/17878134/509f4b7a-68ae-11e6-88ee-6e70bfa093e8.png)
 ## Diagrama de despliegue
 _Definir el diagrama de despliegue [Issue](https://github.com/SPL-201620/RCBike/issues/5)_
