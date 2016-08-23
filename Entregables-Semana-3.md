@@ -8,7 +8,8 @@ La otra funcionalidad es acceder a la oferta de las bicicletas puestas en venta,
 
 Si la transacción es exitosa, es obligación del vendedor actualizar el estado de la transacción a fin que no sea objeto de más requerimientos por parte de compradores.  
 
-¿Qué valor estamos entregando al cliente?
+**¿Qué valor estamos entregando al cliente?**
+
 Le permitimos a usuarios vendedores acceder a una plataforma con usuarios enfocados en el mercado de bicicletas, y al mismo tiempo los compradores encontrarán vendedores especializados en el tema. 
 
 **¿Cuál Problema estamos ayudando a resolver?**
