@@ -1,5 +1,13 @@
 ## Información detallada de funcionalidad del componente por grupo. 
-Los usuarios podrán publicar bicicletas para la venta, indicando el estado del producto (nueva, usada), la configuración (validación de las partes del producto), el precio, y la ubicación geográfica del producto. Al mismo tiempo los usuarios del sistema podrán consultar lo productos a la venta y aceptar las ofertas presentes.
+
+Venta de bicicletas
+
+El usuario contará con dos funcionalidades en este componente, una de ellas es poner en venta una bicicleta, para lo cual deberá insertar la información de configuración de la misma así: marca, tipo de marco, tipo de llantas, transmisión, frenos, accesorios, costo, ciudad de venta, estado de la bicicleta, una fotografía del producto, datos de contacto, observaciones y estado de la transacción. 
+
+La otra funcionalidad es acceder a la oferta de las bicicletas puestas en venta, para lo cual el usuario contará con un buscador que le permita filtrar por una o varias de las características anteriormente descritas y podrá acceder a los datos de contacto del vendedor del producto de su escogencía. 
+
+Si la transacción es exitosa, es obligación del vendedor actualizar el estado de la transacción a fin que no sea objeto de más requerimientos por parte de compradores.  
+
 ¿Qué valor estamos entregando al cliente?
 Le permitimos a usuarios vendedores acceder a una plataforma con usuarios enfocados en el mercado de bicicletas, y al mismo tiempo los compradores encontrarán vendedores especializados en el tema. 
 
