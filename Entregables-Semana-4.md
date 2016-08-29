@@ -26,11 +26,13 @@ Este servicio es genérico para el grupo de clientes que manejamos en toda la so
 Los vendedores usarán una sección del sistema donde podrán publicar y administrar sus productos a la venta, por otro lado,  los compradores accederán a la búsqueda y compra de productos.
 
 ## Casos de uso
-![casosusorcbike](https://cloud.githubusercontent.com/assets/101752/17872345/3d37f510-6885-11e6-9bff-8520a6c5cc4f.png)
+![casosuso](https://cloud.githubusercontent.com/assets/20938243/18070826/35edcef6-6e16-11e6-9830-a3d1614cb848.png)
 ## Diagrama de clases
-![clases](https://cloud.githubusercontent.com/assets/101752/17877799/a3213582-68ab-11e6-88e3-e75ef95e83a3.png)
+![clases](https://cloud.githubusercontent.com/assets/20938243/18070808/1427bea8-6e16-11e6-937b-ad824815b08a.png)
+## Matriz Casos de uso - Producto
+![matriz](https://cloud.githubusercontent.com/assets/20938243/18070866/75ecc098-6e16-11e6-8e43-bb960a88fe53.png)
 ## Diagrama de componentes
-![componentes](https://cloud.githubusercontent.com/assets/101752/17878134/509f4b7a-68ae-11e6-88ee-6e70bfa093e8.png)
-![interfaces](https://cloud.githubusercontent.com/assets/101752/17878260/3de71444-68af-11e6-9963-552d5493f3f7.png)
+![componentes](https://cloud.githubusercontent.com/assets/20938243/18070771/cc524ce2-6e15-11e6-96a4-70cb5a49db47.png)
+![interfaces](https://cloud.githubusercontent.com/assets/20938243/18070785/e4d2ff78-6e15-11e6-82cd-c5ce98ba400e.png)
 ## Diagrama de despliegue
-![diagramadedesplieguercbike](https://cloud.githubusercontent.com/assets/20893924/17878393/f8641f4c-68af-11e6-8444-c62eba8cddb3.png)
+![despliegue](https://cloud.githubusercontent.com/assets/20938243/18070747/9104810a-6e15-11e6-94fb-4e48a25decce.png)
