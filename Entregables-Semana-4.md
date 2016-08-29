@@ -1,6 +1,6 @@
 ## Información detallada de funcionalidad del componente por grupo. 
 
-**Venta de bicicletas
+** Venta de bicicletas
 
 El usuario contará con dos funcionalidades en este componente, una de ellas es poner en venta una bicicleta, para lo cual deberá insertar la información de configuración de la misma así: marca, tipo de marco, tipo de llantas, transmisión, frenos, accesorios, costo, ciudad de venta, estado de la bicicleta, una fotografía del producto, datos de contacto, observaciones y estado de la transacción. 
 
