@@ -23,33 +23,6 @@
 * Simplicidad. 
 * Supresión de artefactos innecesarios en la gestión del proyecto.
 
-## Nuestros productos
-
-### RC Bike básico 
-
-* Social
-* Desplazamientos individuales
-* Desplazamientos en grupo
-* Reportes
-
-### RC Bike ventas
-
-* Social
-* Desplazamientos individuales
-* Desplazamientos en grupo
-* Venta de bicicletas
-* Reportes 
-
-### RC Bike plus
-
-* Social
-* Desplazamientos individuales
-* Desplazamientos en grupo
-* Venta de bicicletas
-* Cicloparqueadero
-* Reportes 
-
-
 ## Calendario de actividades
 1. Exploración de nuevos casos de uso 16 de agosto de 2016
 2. Primer prototipo 23 de  agosto de 2016
